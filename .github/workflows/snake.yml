@@ -2,7 +2,7 @@ name: Generate snake
 
 on:
   schedule:
-    - cron: "0 */12 * * *"   # обновлять каждые 12 часов
+    - cron: "17 * * * *"     # обновлять каждый час (не в :00, там очередь GitHub длиннее)
   workflow_dispatch:          # кнопка ручного запуска
   push:
     branches: [main]
